@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Raveena Voice Bot</title>
+  
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    button { margin: 5px; padding: 10px 15px; }
+    #transcript, #response { margin-top: 15px; font-weight: bold; }
+    select { margin: 5px; padding: 8px; }
+  </style>
+</head>
+<body>
+  <h2>🎤 Raveena Voice Bot</h2>
+  <button id="startBtn">Start</button>
+  <button id="stopBtn" disabled>Stop</button>
+  <button id="repeatBtn" disabled>Repeat</button>
+  <button id="typeBtn">Type Instead</button>
+  <br>
+  <label for="voiceSelect">Choose Voice:</label>
+  <select id="voiceSelect"></select>
+  <div id="transcript">Transcript will appear here...</div>
+  <div id="response">Response will appear here...</div>
+  <hr>
+<h3>💬 Suggested Questions You Can Ask Me</h3>
+<ul>
+  <li>What should we know about your life story in a few sentences?</li>
+  <li>What’s your #1 superpower?</li>
+  <li>What are the top 3 areas you’d like to grow in?</li>
+  <li>What misconception do your coworkers have about you?</li>
+  <li>How do you push your boundaries and limits?</li>
+</ul>
+  <!-- Link to your JS file -->
+  <script src="app.js"></script>
+</body>
+</html>
